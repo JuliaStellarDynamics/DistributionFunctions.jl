@@ -1,3 +1,5 @@
-# mac OSX hidden files
-.DS_Store
-.coverage
+Manifest.toml
+*.cov
+*.ipynb_checkpoints/
+*.DS_Store
+*.vscode
